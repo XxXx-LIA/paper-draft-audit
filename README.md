@@ -77,6 +77,3 @@ paper-draft-audit/
 - [audit-report-template.md](assets/audit-report-template.md)：审核报告模板 · Review report template.
 - `agents/openai.yaml`：Codex 界面元数据 · Codex interface metadata.
 
-本清单用于个人质量检查，不代表某期刊的官方审核标准或录用保证，也不通过措辞判断文本是否由 AI 生成。
-
-This checklist supports personal quality review. It is not an official journal assessment or an acceptance guarantee, and it does not determine whether text was AI-generated from wording alone.
