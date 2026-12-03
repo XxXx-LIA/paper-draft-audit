@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人论文写作与初稿审核"
+  short_description: "按个人十五项标准核查论文主线、实验论证、公式图表与引文规范"
+  default_prompt: "请使用 $paper-draft-audit 按我的十五项标准审核这份论文初稿，逐项给出状态、定位证据和修改建议，区分实质问题与格式问题。"
